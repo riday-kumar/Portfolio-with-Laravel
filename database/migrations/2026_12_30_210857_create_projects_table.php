@@ -14,7 +14,7 @@ return new class extends Migration
         Schema::create('projects', function (Blueprint $table) {
             $table->id();
             $table->string("title");
-            $table->string("description");
+            $table->text("description");
             $table->string("image_path")->nullable();
             $table->string("github_url")->nullable();
             $table->string("live_url")->nullable();

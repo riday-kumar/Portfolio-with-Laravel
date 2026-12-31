@@ -18,6 +18,9 @@
     </header>
 
     <main class="mx-auto max-w-5xl px-6 py-20">
+        @if (session('success'))
+            <div class="mb-4 text-sm text-green-600">{{ session('success') }}</div>
+        @endif
        {{ $slot }}
 
     </main>

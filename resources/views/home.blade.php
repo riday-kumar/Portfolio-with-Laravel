@@ -11,11 +11,11 @@
         <div class="mt-8 grid gap-6 sm:grid-cols-2">
             @foreach ($projects as $project)
                 <article class="rounded-2xl border border-stone-200 bg-white p-6 shadow-sm">
-                    {{-- @if ($project->image_path)
+                    @if ($project->image_path)
                         <img src="{{ asset('storage/' . $project->image_path) }}" alt="{{ $project->title }}" class="mb-4 aspect-video w-full rounded-xl object-cover">
-                    @endif --}}
-                    <h3 class="text-lg font-semibold">{{ $project["title"] }}</h3>
-                    <p class="mt-2 leading-7 text-stone-600">{{ $project["description"] }}</p>
+                    @endif
+                    <h3 class="text-lg font-semibold">{{ $project->title }}</h3>
+                    <p class="mt-2 leading-7 text-stone-600">{{ $project->description }}</p>
                     {{-- <div class="mt-4 flex gap-4 text-sm font-semibold">
                         @if ($project->github_url)
                             <a href="{{ $project->github_url }}" target="_blank" class="text-indigo-600 hover:text-indigo-800">GitHub</a>
